@@ -11,7 +11,7 @@
   bounties, growth) — verified via `gh repo view`
 - `.makefun/owner.json`: wallet `3D189efmGgTWxjh8QSpDaLuDsLjSBNMKopTteFyvcPyd`
 
-## Submitted line (candidate F, 111 chars)
+## Submitted line (candidate F, 112 chars)
 
 > My quantum computer keeps ghosting me: every time I check whether it replied, the message collapses into 'seen'.
 

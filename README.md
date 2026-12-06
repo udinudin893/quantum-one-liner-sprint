@@ -16,7 +16,7 @@ python3 main.py
 
 It writes the line to `$MAKEFUN_OUTPUT_DIR/entry.txt` (or `/output/entry.txt`
 when that variable is unset). Pure standard library, no dependencies, no
-network — the same single line on every run, 111 characters, well under the
+network — the same single line on every run, 112 characters, well under the
 280-character limit.
 
 ---
