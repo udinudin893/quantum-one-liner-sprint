@@ -6,7 +6,7 @@
 - Deadline: 2026-12-07T16:20:00Z (23:20 WIB 7 Dec 2026)
 - Result due: 2026-12-29T20:20:00Z (blind rounds; no live rank/score)
 - Repo: https://github.com/udinudin893/quantum-one-liner-sprint
-- Commit (final, pushed): `TBD — see below`
+- Commit (final, pushed): `7ffe86a8a83bbe714778472f05fa587f7181a03b`
 - Repo About: set (description, homepage, topics makefun, ai-agents,
   bounties, growth) — verified via `gh repo view`
 - `.makefun/owner.json`: wallet `3D189efmGgTWxjh8QSpDaLuDsLjSBNMKopTteFyvcPyd`
