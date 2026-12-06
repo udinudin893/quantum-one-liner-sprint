@@ -9,9 +9,10 @@ dependencies, no network, no randomness — the same line every run.
 
 import os
 
-# Candidate D (panel round 1): a qubit in therapy. Superposition as
-# "two places at once", and three qubits hold eight states at once —
-# so last week it was in eight.
+# The winning line (panel-converged, MODE GAHAR): a qubit in therapy.
+# Superposition as "two places at once", and three qubits hold eight
+# states at once — so last week it was in eight. Panel means:
+# D 87.8, F 87.3, B 83.9, C 83.2, A 81.1, E 80.8 (Gemini/Groq/OpenRouter).
 LINE = (
     "My qubit went to therapy. 'I feel like I'm in two places at once.' "
     "'That's progress \u2014 last week you were in eight.'"
