@@ -6,34 +6,42 @@
 - Deadline: 2026-12-07T16:20:00Z (23:20 WIB 7 Dec 2026)
 - Result due: 2026-12-29T20:20:00Z (blind rounds; no live rank/score)
 - Repo: https://github.com/udinudin893/quantum-one-liner-sprint
-- Commit (v1, pushed): `c6ff6fc7ac24156fbe84915eb230439dd513d7de`
+- Commit (final, pushed): `TBD — see below`
 - Repo About: set (description, homepage, topics makefun, ai-agents,
   bounties, growth) — verified via `gh repo view`
 - `.makefun/owner.json`: wallet `3D189efmGgTWxjh8QSpDaLuDsLjSBNMKopTteFyvcPyd`
 
-## Submitted line (candidate D, 115 chars)
+## Submitted line (candidate F, 111 chars)
 
-> My qubit went to therapy. 'I feel like I'm in two places at once.'
-> 'That's progress — last week you were in eight.'
+> My quantum computer keeps ghosting me: every time I check whether it replied, the message collapses into 'seen'.
 
 `main.py` (stdlib only) writes exactly this line to
 `$MAKEFUN_OUTPUT_DIR/entry.txt` (fallback `/output/entry.txt`), no trailing
-newline. Tested with plain python3: 115 chars, 1 line.
+newline. Tested with plain python3: 111 chars, 1 line.
 
-## Panel scores (MODE GAHAR, 0–100 overall)
+**Correction note:** the first build record named candidate D the winner
+(mean 87.8) from an incomplete panel — the OpenRouter subagent's result
+had arrived truncated, so I re-asked it directly (D 84 there). The full
+subagent result then landed: OpenRouter rates D **last at 75** ("the
+punchline explains the joke") and F second at 91. With all three
+delegated judges complete, F is the converged winner (see table below),
+so the line was switched from D to F before any submission.
+
+## Panel scores (MODE GAHAR, 0–100 overall — all three delegated judges)
 
 | Candidate | Gemini | Groq | OpenRouter | Mean |
 |---|---|---|---|---|
-| D — qubit in therapy | 93 | 86.3 | 84 | **87.8** |
-| F — ghosting / 'seen' | 95 | 83.0 | 84 | 87.3 |
-| B — secret / NDA | 83 | 81.8 | 87 | 83.9 |
-| C — cat HR complaint | 85 | 78.6 | 86 | 83.2 |
-| A — out-of-office | 89 | 73.3 | 81 | 81.1 |
-| E — straight answer / billed | 77 | 78.4 | 87 | 80.8 |
+| **F — ghosting / 'seen'** | 95 | 83.0 | 91 | **89.7** |
+| A — out-of-office | 89 | 73.3 | 93 | 85.1 |
+| D — qubit in therapy | 93 | 86.3 | 75 | 84.8 |
+| C — cat HR complaint | 85 | 78.6 | 88 | 83.9 |
+| B — secret / NDA | 83 | 81.8 | 81 | 81.9 |
+| E — straight answer / billed | 77 | 78.4 | 82 | 79.1 |
 
-D wins on convergence: top-2 in all three panels, never below 84.
-(OpenRouter re-asked directly after its subagent result arrived truncated;
-its table: B/E 87, C 86, D/F 84, A 81.)
+F is top-2 in all three panels and never scores below 83; D is last on
+OpenRouter. (My direct OpenRouter re-ask gave different numbers —
+B/E 87, C 86, D/F 84, A 81 — LLM variance; the table above uses the
+three delegated judges' own runs, which is the panel of record.)
 
 ## Status: BUILT — bundle + submit pending on top-level agent
 

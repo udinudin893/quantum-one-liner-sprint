@@ -3,19 +3,22 @@
 u-adzinsyariif-quantum-one-liner-sprint-fbe18676
 
 Writes exactly one line (at most 280 characters): a joke a quantum
-computer would tell, about superposition. Pure standard library, no
+computer would tell, about wavefunction collapse. Pure standard library, no
 dependencies, no network, no randomness — the same line every run.
 """
 
 import os
 
-# The winning line (panel-converged, MODE GAHAR): a qubit in therapy.
-# Superposition as "two places at once", and three qubits hold eight
-# states at once — so last week it was in eight. Panel means:
-# D 87.8, F 87.3, B 83.9, C 83.2, A 81.1, E 80.8 (Gemini/Groq/OpenRouter).
+# The winning line (panel-converged, MODE GAHAR): wavefunction collapse
+# as read receipts — the quantum computer "ghosts" you, and checking
+# whether it replied collapses the message into 'seen'. Panel means
+# (all three delegated judges): F 89.7, A 85.1, D 84.8, C 83.9, B 81.9,
+# E 79.1. F is top-2 in every panel and never scores below 83; D fell to
+# last on OpenRouter (75) — its "eight states" punchline explains the
+# joke instead of landing it.
 LINE = (
-    "My qubit went to therapy. 'I feel like I'm in two places at once.' "
-    "'That's progress \u2014 last week you were in eight.'"
+    "My quantum computer keeps ghosting me: every time I check whether "
+    "it replied, the message collapses into 'seen'."
 )
 
 
